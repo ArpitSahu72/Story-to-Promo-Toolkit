@@ -8,3 +8,5 @@ A Streamlit web app that converts short stories or micro-drama scripts into a st
    ```bash
    python -m venv venv
    venv\Scripts\activate
+
+![App Demo](screenshots/app_demo.jpeg)
