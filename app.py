@@ -4,12 +4,10 @@ import streamlit as st
 from google import genai
 from google.genai import types
 
-# Check AI Studio for the current free Flash model name if this one isn't available
 MODEL = "gemini-3.5-flash-lite"
 
 st.set_page_config(page_title="Story-to-Promo Toolkit")
 
-# API key: environment variable first, then Streamlit secrets
 API_KEY = os.getenv("GEMINI_API_KEY")
 if not API_KEY:
     try:
